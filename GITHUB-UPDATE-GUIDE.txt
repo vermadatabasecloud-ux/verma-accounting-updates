@@ -1,0 +1,23 @@
+GITHUB SE AUTO UPDATE - Setup (sirf ek baar, ~5 min)
+=====================================================
+A. GitHub repo banao
+  1. github.com par account banao / login karo.
+  2. Upar right "+" > New repository. Naam: vap-updates. Visibility: PUBLIC (zaroori). Create.
+  3. "uploading an existing file" par click karo > is folder ki dono files daalo:
+       version.json  +  VAP-Update-x.x.x.zip
+     > Commit changes.
+
+B. Software ko repo batao
+  - Har PC par: Company Master > Software Update > source "GitHub" >
+    repo: <aapka-username>/vap-updates , Branch: main > Save > Check for update.
+  - YA sab PCs ke liye ek saath: app\config.js me
+       UPDATE_GITHUB: '<aapka-username>/vap-updates',
+    (naye Setup/Portable me ye daal ke do – phir koi setting nahi karni).
+  - "Auto check" ON rahe to software har 12 ghante me khud check karke update batata hai.
+
+C. Har naye update par
+  1. Repo me nayi VAP-Update-x.x.x.zip upload karo.
+  2. version.json ko nayi wali se replace karo (Add file > Upload files, same naam = replace).
+  Bas. Saare PCs par update aa jayega.
+
+Note: Repo PUBLIC hona chahiye. Private repo se software download nahi kar sakta.

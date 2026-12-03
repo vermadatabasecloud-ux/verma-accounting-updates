@@ -1,0 +1,17 @@
+{
+  "version": "3.9.8",
+  "date": "2026-12-04",
+  "notes": [
+    "NAYA: Ledger Pro - advanced Ledger (Statement, Analysis, T-Account, Ageing, Reconciliation, Bill-wise, Export/Share)",
+    "Simple Ledger option (top right toggle)",
+    "Dashboard: Cash & Bank Status panel + Settings (kaunsa panel dikhana hai) + mouse se drag-drop, layout save rehta hai",
+    "Toolbar: Receipt/Payment/Contra naye voucher se linked, naya Contra button",
+    "MEGA Cloud auto update (v3.9.7) - Company Master > Software Update > MEGA Cloud",
+    "Cash & Bank Management Centre (v3.9.6) bhi shamil - purane 3.9.0-3.9.5 PC bhi seedha 3.9.8 le sakte hain"
+  ],
+  "package": "VAP-Update-3.9.8.zip",
+  "sha256": "8c3267889975533d2cef7fc6acf6cef532cbd520388e006e38a510b2d0500f56",
+  "size": 140116,
+  "minVersion": "3.9.0",
+  "mandatory": false
+}
